@@ -47,6 +47,6 @@
 | [#191](https://showheyohtaki.github.io/motion-prompt/#191) | **子弹时间** | Bullet time | 时间静止，相机绕主体旋转 | 在跳跃最高点用子弹时间：让时间停住，只有相机绕着人物转。 |
 | [#192](https://showheyohtaki.github.io/motion-prompt/#192) | **蒙太奇** | Montage | 用一连串短镜头压缩时间 | 用蒙太奇表现一个月的练习，连续排列约 7 个短镜头。 |
 
-点击编号可打开动态示例。单个术语的时间、缓动数值与参考代码位于： `api/v1/en/e/<id>.txt` ([#169](../../api/v1/en/e/169.txt)).
+点击编号可打开动态示例。单个术语的时间、缓动数值与参考代码位于： `api/v1/zh-Hans/e/<id>.txt` ([#169](../../api/v1/zh-Hans/e/169.txt)).
 
 [全部分类](../README.md)

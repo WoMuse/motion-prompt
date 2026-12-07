@@ -297,6 +297,7 @@ html.has-tray { scroll-padding-bottom: calc(var(--tray-h, 0px) + 16px); }
   .top-gh { display: none; }
   .top-nav { gap: 4px; }
   .top-link { padding: 6px 8px; }
+  .seg-b { padding: 5px 6px; }
 }
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }

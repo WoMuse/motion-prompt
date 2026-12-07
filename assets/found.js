@@ -76,6 +76,39 @@
       removeP1: 'To ask for a removal or a correction, use the ', removeLink: 'issue form on GitHub', removeP2: '. We act on it once the request is confirmed.',
       thanks1: 'The format — moving samples with a prompt you can copy — was inspired by', thanks2: '. Thank you.',
     },
+    'zh-Hans': {
+      title: '找到的案例｜Motion Prompt',
+      skip: '跳到案例列表', navLabel: '站内导航', navGallery: '示例', navFound: '案例', langLabel: '语言',
+      themeToDark: '切换到深色模式', themeToLight: '切换到浅色模式',
+      eyebrow: '找到的案例',
+      h1: '用名字和示例，建立共同语言的人们',
+      lead: '这里汇集了一些人发布的帖子，他们把向 AI 提要求用的名字，连同可运行的示例或速查表一起公开。领域、语言、呈现方式各不相同。我们挑选的是作者自己做过示例的帖子，帖子内容与权利归各发布者所有。',
+      leadNote: '这里介绍这些内容，并不意味着发布者支持本站。介绍文字由本站撰写。',
+      noteH: '关于嵌入内容',
+      noteP: '本页面通过 X（原 Twitter）的嵌入内容展示各条帖子。打开时会从 X 的服务器加载，并使用 X 的 Cookie。X 可能记录此次浏览并用于广告。加载时我们附加了要求不用于个性化推荐的设置（dnt）。',
+      notePrivacy: 'X 隐私政策', noteCookies: '关于 X 的 Cookie',
+      listH: '案例列表', loadListFailed: '无法加载列表。',
+      count: '{n} 条',
+      postLang: { ja: '日语', en: '英语', 'zh-Hans': '中文' },
+      postLangLabel: '帖子语言：{l}',
+      viewOnX: '在 X 上查看',
+      viewOnXLabel: '在 X 上查看 {a} 的帖子',
+      loading: '正在加载…',
+      gone: '这条帖子无法显示（可能已被删除）。',
+      failed: '无法从 X 加载。可能是广告拦截等阻止了加载。可以通过“在 X 上查看”打开。',
+      shown: '已显示 {a} 的帖子',
+      moreH: '欢迎分享案例',
+      recH: '推荐帖子（也欢迎自荐）',
+      recP: '如果你发现某个帖子把名字配上示例公开，欢迎在 GitHub 的 Issue 里告诉我们。也可以是你自己的帖子。我们只嵌入和链接，不会把图片或视频复制到本站。',
+      recLink: '推荐案例（GitHub Issue）',
+      rmH: '希望下架时',
+      rmP: '如果你希望下架自己的帖子，或介绍文字有误，请通过 Issue 表单提出。确认后我们会尽快处理。',
+      rmLink: '申请下架或更正（GitHub Issue）',
+      author: '作者', authorName: '大滝昇平',
+      whyLink: '为什么做这个', makeLink: '做自己领域、自己语言的版本', addLink: '补充你所在领域的名字', listLink: '名字列表（GitHub）',
+      removeP1: '下架或更正请求请通过', removeLink: 'GitHub 的 Issue 表单', removeP2: '提交。确认后我们会尽快处理。',
+      thanks1: '把可运行的示例排在一起、复制提示词就能使用的形式，灵感来自', thanks2: '。谢谢。',
+    },
   };
 
   var store = {
@@ -84,12 +117,12 @@
     del: function (k) { try { localStorage.removeItem(k); } catch (e) { /* ignore */ } },
   };
   var darkQuery = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : { matches: false };
-  var state = { lang: root.lang === 'en' ? 'en' : 'ja', data: null };
+  var state = { lang: root.lang === 'ja' ? 'ja' : (root.lang === 'en' ? 'en' : 'zh-Hans'), data: null };
   var cards = [];   // { item, el, box, status, shown, token }
 
   function t(key, vars) {
     var s = I18N[state.lang][key];
-    if (s == null) s = I18N.ja[key];
+    if (s == null) s = I18N['zh-Hans'][key];
     if (s == null) s = key;
     if (vars && typeof s === 'string') Object.keys(vars).forEach(function (k) { s = s.split('{' + k + '}').join(vars[k]); });
     return s;

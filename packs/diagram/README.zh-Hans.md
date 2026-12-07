@@ -45,6 +45,6 @@
 | [#239](https://showheyohtaki.github.io/motion-prompt/#239) | **V 形流程图** | Chevron process | 横向排列箭头形状的步骤 | 用 V 形流程图展示 5 天培训的安排：横向排 5 个箭头，每个下面写两行内容。 |
 | [#240](https://showheyohtaki.github.io/motion-prompt/#240) | **同心圆图** | Concentric circle diagram | 用嵌套的圆逐层缩小市场范围 | 用同心圆图展示线上学习的市场规模：从外到内分为 TAM、SAM、SOM 三层，并写上金额。 |
 
-点击编号可打开动态示例。单个术语的时间、缓动数值与参考代码位于： `api/v1/en/e/<id>.txt` ([#217](../../api/v1/en/e/217.txt)).
+点击编号可打开动态示例。单个术语的时间、缓动数值与参考代码位于： `api/v1/zh-Hans/e/<id>.txt` ([#217](../../api/v1/zh-Hans/e/217.txt)).
 
 [全部分类](../README.md)

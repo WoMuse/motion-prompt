@@ -45,6 +45,6 @@
 | [#119](https://showheyohtaki.github.io/motion-prompt/#119) | **漏光** | Light leak | 红橙色光像漏入胶片一样侵入画面 | 夏日回忆照片右边缘漏入红橙色光。 |
 | [#120](https://showheyohtaki.github.io/motion-prompt/#120) | **双重曝光** | Double exposure | 两幅影像叠合在同一画面 | 用双重曝光把森林山景叠在侧脸剪影上：白色背景，只在人物轮廓内显示风景。 |
 
-点击编号可打开动态示例。单个术语的时间、缓动数值与参考代码位于： `api/v1/en/e/<id>.txt` ([#097](../../api/v1/en/e/097.txt)).
+点击编号可打开动态示例。单个术语的时间、缓动数值与参考代码位于： `api/v1/zh-Hans/e/<id>.txt` ([#097](../../api/v1/zh-Hans/e/097.txt)).
 
 [全部分类](../README.md)

@@ -1,0 +1,16 @@
+请使用「刮刮卡」（Scratch to reveal），这是「落地页与网页效果（第 3 弹）」中的一个名称。
+Motion Prompt #253
+
+含义: 刮开后露出下面的图案
+示例展示了什么: A coin rubs across the card's coating in a zigzag and "当たり！30% OFF" shows through the scratched path. When it is done the rest of the coating fades and the text gives a small bounce.
+规格:
+- A 511 × 170 viewport: a 211 × 106 card (radius 12); underneath, a white panel with blue confetti, "当たり！" and "30% OFF". One pass takes 4.7 s (twice per 9.4 s pack cycle).
+- Coin: a zigzag over 0.45–2.45 s. x is a triangle wave (one round trip per 0.84 s) from edge to edge 24 px inside the card; y goes from top to bottom over 2 s.
+- The coating (blue diagonal gradient #9DB8F6 → #C9D8FB → #9DB8F6 with white stripes) is drawn offscreen; the coin's path is stroked in destination-out with width 24 and round caps, so holes open only where it rubbed.
+- Over 2.55–2.9 s the rest of the coating fades 1 → 0; the prize text bounces 1 → 1.08 → 1 over 2.6–2.95 s. A fresh coating fades back in over 4.1–4.55 s.
+- A real build counts the share of scratched area (say 50%) and clears the rest once it passes.
+适用场景: Use it for campaigns, coupons and prize draws where people should uncover the result themselves.
+
+参考实现（Canvas 2D，画面只由时间决定的函数）: https://showheyohtaki.github.io/motion-prompt/api/v1/zh-Hans/e/253.txt
+共用辅助代码: https://showheyohtaki.github.io/motion-prompt/api/v1/kit/lp3.js
+保留参考实现的形状、时序和缓动数值，只把其中的文字、颜色和素材换成我正在做的东西。

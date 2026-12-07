@@ -1,244 +1,243 @@
 # Motion Prompt
 
-**English** | [日本語](README.ja.md)
+[English](README.en.md) · [日本語](README.ja.md) | **简体中文**
 
-> 日本語の説明は [README.ja.md](README.ja.md) にあります。
-> 中文用户：所有名称一览都有简体中文和繁體中文版本，见 [`packs/`](packs/README.md)。
-> En español: todas las listas de nombres están en español en [`packs/`](packs/README.md).
-> The name lists are in English, Japanese, Spanish, Simplified Chinese and Traditional Chinese (see [`packs/`](packs/README.md)); the gallery is in English and Japanese. For another language, give [`make-your-own/prompts/en/01-translate.md`](make-your-own/prompts/en/01-translate.md) to a coding AI.
+> 英文说明见 [README.en.md](README.en.md)。
+> 所有名称一览都有简体中文和繁體中文版本，见 [`packs/`](packs/README.md)。
+> 画廊默认简体中文，另有英文和日文版本。想支持其他语言，把 [`make-your-own/prompts/en/01-translate.md`](make-your-own/prompts/en/01-translate.md) 交给编码 AI 即可。
 
-A library of names for the things you ask an AI to make. Each name comes with a moving sample, a one-line meaning and an example of how to ask for it. Eleven sets are in it now, 24 names each and 264 in all: motion-graphics moves (`motion`), camera moves (`camera`), UI component names (`ui`), landing page and web effects (`lp`), photo looks, lighting and styles (`photo`), motion-graphics moves, part 2 (`motion2`), landing page and web effects, part 2 (`lp2`), camera moves and transitions, part 2 (`camera2`), art styles for image generation (`artstyle`), diagrams and charts for slides (`diagram`), and landing page and web effects, part 3 (`lp3`). It also comes with the prompts to make the same kind of library for your own field, in your own language.
+这是一个收录「向 AI 提出请求时所用名称」的库。每个名称都配有动态示例、一句话的含义和一个提出需求的例子。目前共 11 组、每组 24 个、合计 264 个：动态图形的运动（`motion`）、镜头运动（`camera`）、UI 组件名称（`ui`）、落地页与网页效果（`lp`）、照片质感、光线与风格（`photo`）、动态图形的运动 第 2 弹（`motion2`）、落地页与网页效果 第 2 弹（`lp2`）、镜头运动与转场 第 2 弹（`camera2`）、图像生成用的画风（`artstyle`）、演示文稿用的图解与图表（`diagram`）、落地页与网页效果 第 3 弹（`lp3`）。此外还附有提示词，让你用自己的语言、为自己的领域做出同样的库。
 
-| Motion graphics | Camera moves |
+| 动态图形 | 镜头运动 |
 |---|---|
-| ![Motion graphics names 01–08](assets/preview-motion.gif) | ![Camera move names 01–08](assets/preview-camera.gif) |
+| ![动态图形名称 01–08](assets/preview-motion.gif) | ![镜头运动名称 01–08](assets/preview-camera.gif) |
 
-- Gallery (every sample, moving): https://showheyohtaki.github.io/motion-prompt/
-- Name lists you can read here on GitHub: [`packs/`](packs/README.md)
-- Examples from other people who share names with samples (embeds and links to their posts on X): https://showheyohtaki.github.io/motion-prompt/found.html
+- 画廊（所有示例都会动）: https://showheyohtaki.github.io/motion-prompt/
+- 可直接在 GitHub 上阅读的名称一览: [`packs/`](packs/README.md)
+- 其他分享名称与示例的人的案例（嵌入和指向其 X 帖子的链接）: https://showheyohtaki.github.io/motion-prompt/found.html
 
-## Why I made this
+## 为什么做这个
 
-I posted a few short videos that put names to motion-graphics moves and camera moves, and over the next few days a lot of comments came in. One of them said, in essence, that what had been holding them back was not a lack of imagination. It was not knowing what this kind of movement is called.
+我发了几条短视频，给动态图形的运动和镜头运动起了名字，之后几天收到了很多评论。其中一条大意是说，阻碍他们的并不是缺乏想象力，而是不知道这种运动该怎么称呼。
 
-Reading that, I thought: if people who know their field, in many languages, laid out the "common language" you need to work well with AI as a library you can look through, it would be really useful. So I tried making that as a GitHub repository.
+看到这条评论我想：如果各个语言、各个领域里熟悉业务的人，能把与 AI 顺畅协作所需的「通用语言」整理成一个可供翻阅的库，那会非常有用。于是我试着把它做成了一个 GitHub 仓库。
 
-This is not one style to copy. It is a place where you can use the prompts and instructions here to make motion graphics like these, and to make the same kind of name samples for your own field, in your own language, with whatever look you like.
+这里不是让你照搬某一种风格。你可以用这里的提示词和说明做出这样的动态图形，也可以按自己的领域、自己的语言、自己喜欢的样子制作同样的名称示例。我想要的正是这样一个地方。
 
-Another comment said: "this is how you become a creative director". Exactly. I think it would be a wonderful thing if there were more creative directors all over the world, doing great work together with AI.
+还有一条评论说："this is how you become a creative director"（这就是成为创意总监的方式）。说得没错。如果全世界有更多创意总监与 AI 一起做出出色的工作，那将是一件很美好的事。
 
-Shohei Ohtaki
+大滝昇平（Shohei Ohtaki）
 
-## The names in here now
+## 目前收录的名称
 
-| Numbers | Pack | Names | Lists |
+| 编号 | 分类 | 名称 | 一览 |
 |---|---|---|---|
-| 001–024 | `motion`: motion graphics moves | 24 | [English](packs/motion/README.md) · [日本語](packs/motion/README.ja.md) · [Español](packs/motion/README.es.md) · [简体中文](packs/motion/README.zh-Hans.md) · [繁體中文](packs/motion/README.zh-Hant.md) |
-| 025–048 | `camera`: camera moves and transitions | 24 | [English](packs/camera/README.md) · [日本語](packs/camera/README.ja.md) · [Español](packs/camera/README.es.md) · [简体中文](packs/camera/README.zh-Hans.md) · [繁體中文](packs/camera/README.zh-Hant.md) |
-| 049–072 | `ui`: UI component names | 24 | [English](packs/ui/README.md) · [日本語](packs/ui/README.ja.md) · [Español](packs/ui/README.es.md) · [简体中文](packs/ui/README.zh-Hans.md) · [繁體中文](packs/ui/README.zh-Hant.md) |
-| 073–096 | `lp`: landing page and web effects | 24 | [English](packs/lp/README.md) · [日本語](packs/lp/README.ja.md) · [Español](packs/lp/README.es.md) · [简体中文](packs/lp/README.zh-Hans.md) · [繁體中文](packs/lp/README.zh-Hant.md) |
-| 097–120 | `photo`: photo looks, lighting and styles | 24 | [English](packs/photo/README.md) · [日本語](packs/photo/README.ja.md) · [Español](packs/photo/README.es.md) · [简体中文](packs/photo/README.zh-Hans.md) · [繁體中文](packs/photo/README.zh-Hant.md) |
-| 121–144 | `motion2`: motion graphics moves, part 2 | 24 | [English](packs/motion2/README.md) · [日本語](packs/motion2/README.ja.md) · [Español](packs/motion2/README.es.md) · [简体中文](packs/motion2/README.zh-Hans.md) · [繁體中文](packs/motion2/README.zh-Hant.md) |
-| 145–168 | `lp2`: landing page and web effects, part 2 | 24 | [English](packs/lp2/README.md) · [日本語](packs/lp2/README.ja.md) · [Español](packs/lp2/README.es.md) · [简体中文](packs/lp2/README.zh-Hans.md) · [繁體中文](packs/lp2/README.zh-Hant.md) |
-| 169–192 | `camera2`: camera moves and transitions, part 2 | 24 | [English](packs/camera2/README.md) · [日本語](packs/camera2/README.ja.md) · [Español](packs/camera2/README.es.md) · [简体中文](packs/camera2/README.zh-Hans.md) · [繁體中文](packs/camera2/README.zh-Hant.md) |
-| 193–216 | `artstyle`: art styles for image generation | 24 | [English](packs/artstyle/README.md) · [日本語](packs/artstyle/README.ja.md) · [Español](packs/artstyle/README.es.md) · [简体中文](packs/artstyle/README.zh-Hans.md) · [繁體中文](packs/artstyle/README.zh-Hant.md) |
-| 217–240 | `diagram`: diagrams and charts for slides | 24 | [English](packs/diagram/README.md) · [日本語](packs/diagram/README.ja.md) · [Español](packs/diagram/README.es.md) · [简体中文](packs/diagram/README.zh-Hans.md) · [繁體中文](packs/diagram/README.zh-Hant.md) |
-| 241–264 | `lp3`: landing page and web effects, part 3 | 24 | [English](packs/lp3/README.md) · [日本語](packs/lp3/README.ja.md) · [Español](packs/lp3/README.es.md) · [简体中文](packs/lp3/README.zh-Hans.md) · [繁體中文](packs/lp3/README.zh-Hant.md) |
+| 001–024 | `motion`：动态图形的运动 | 24 | [English](packs/motion/README.md) · [日本語](packs/motion/README.ja.md) · [Español](packs/motion/README.es.md) · [简体中文](packs/motion/README.zh-Hans.md) · [繁體中文](packs/motion/README.zh-Hant.md) |
+| 025–048 | `camera`：镜头运动与转场 | 24 | [English](packs/camera/README.md) · [日本語](packs/camera/README.ja.md) · [Español](packs/camera/README.es.md) · [简体中文](packs/camera/README.zh-Hans.md) · [繁體中文](packs/camera/README.zh-Hant.md) |
+| 049–072 | `ui`：UI 组件名称 | 24 | [English](packs/ui/README.md) · [日本語](packs/ui/README.ja.md) · [Español](packs/ui/README.es.md) · [简体中文](packs/ui/README.zh-Hans.md) · [繁體中文](packs/ui/README.zh-Hant.md) |
+| 073–096 | `lp`：落地页与网页效果 | 24 | [English](packs/lp/README.md) · [日本語](packs/lp/README.ja.md) · [Español](packs/lp/README.es.md) · [简体中文](packs/lp/README.zh-Hans.md) · [繁體中文](packs/lp/README.zh-Hant.md) |
+| 097–120 | `photo`：照片质感、光线与风格 | 24 | [English](packs/photo/README.md) · [日本語](packs/photo/README.ja.md) · [Español](packs/photo/README.es.md) · [简体中文](packs/photo/README.zh-Hans.md) · [繁體中文](packs/photo/README.zh-Hant.md) |
+| 121–144 | `motion2`：动态图形的运动 第 2 弹 | 24 | [English](packs/motion2/README.md) · [日本語](packs/motion2/README.ja.md) · [Español](packs/motion2/README.es.md) · [简体中文](packs/motion2/README.zh-Hans.md) · [繁體中文](packs/motion2/README.zh-Hant.md) |
+| 145–168 | `lp2`：落地页与网页效果 第 2 弹 | 24 | [English](packs/lp2/README.md) · [日本語](packs/lp2/README.ja.md) · [Español](packs/lp2/README.es.md) · [简体中文](packs/lp2/README.zh-Hans.md) · [繁體中文](packs/lp2/README.zh-Hant.md) |
+| 169–192 | `camera2`：镜头运动与转场 第 2 弹 | 24 | [English](packs/camera2/README.md) · [日本語](packs/camera2/README.ja.md) · [Español](packs/camera2/README.es.md) · [简体中文](packs/camera2/README.zh-Hans.md) · [繁體中文](packs/camera2/README.zh-Hant.md) |
+| 193–216 | `artstyle`：图像生成用的画风 | 24 | [English](packs/artstyle/README.md) · [日本語](packs/artstyle/README.ja.md) · [Español](packs/artstyle/README.es.md) · [简体中文](packs/artstyle/README.zh-Hans.md) · [繁體中文](packs/artstyle/README.zh-Hant.md) |
+| 217–240 | `diagram`：演示文稿用的图解与图表 | 24 | [English](packs/diagram/README.md) · [日本語](packs/diagram/README.ja.md) · [Español](packs/diagram/README.es.md) · [简体中文](packs/diagram/README.zh-Hans.md) · [繁體中文](packs/diagram/README.zh-Hant.md) |
+| 241–264 | `lp3`：落地页与网页效果 第 3 弹 | 24 | [English](packs/lp3/README.md) · [日本語](packs/lp3/README.ja.md) · [Español](packs/lp3/README.es.md) · [简体中文](packs/lp3/README.zh-Hans.md) · [繁體中文](packs/lp3/README.zh-Hant.md) |
 
-Each list gives the number, the name, what it means and an example of how to ask an AI for it, in English, Japanese, Spanish, Simplified Chinese and Traditional Chinese. The same names move in the [gallery](https://showheyohtaki.github.io/motion-prompt/).
+每份一览都列出编号、名称、含义以及向 AI 提出需求的示例，提供英文、日文、西班牙文、简体和繁体中文版本。相同的名称也在[画廊](https://showheyohtaki.github.io/motion-prompt/)中动起来。
 
-Each pack has its own look. The motion and motion2 packs are dark navy with four colors. The camera and camera2 packs are light gray with one blue. The ui pack is warm off-white with black and one blue, and a cursor sets each part moving. The lp and lp2 packs draw a white browser window on a pale gray desk, with a vermilion accent and blue for the pictures on the page. The lp3 pack keeps the same browser window, drawn in the light gray and one blue of the camera packs. The photo pack has no shared palette: each card is painted in the colors of its own scene, and the effect fades in and back out so you can compare. The artstyle pack is the one pack with pictures instead of drawings: the same base sketch was given to an image model and redrawn in each style, and a diagonal wipe turns the sketch into the style. The diagram pack draws on pale gray in flat grays and three blues, and each card builds its diagram or chart piece by piece, holds it, and clears it again. That is on purpose. What a pack has to get right is the names, not a house style.
+每个包都有自己的视觉风格。`motion` 和 `motion2` 是深海军蓝配四种颜色。`camera` 和 `camera2` 是浅灰配一种蓝色。`ui` 是温暖的米白配黑色和一种蓝色，光标经过时部件会动起来。`lp` 和 `lp2` 在浅灰色的桌面上画出一个白色浏览器窗口，用朱红作点缀色，页面里的图片用蓝色。`lp3` 沿用同样的浏览器窗口，但用 `camera` 系列的浅灰和一种蓝色绘制。`photo` 没有统一配色：每张卡片都按自己场景的颜色绘制，效果淡入后再淡出，方便前后对比。`artstyle` 是唯一用图片而非图形的组：把同一张底稿交给图像模型，按每种画风重新绘制，再用斜向擦除从底稿切换到画风。`diagram` 在浅灰底上只用灰色和三档蓝色，卡片中的图解或图表会逐步搭好、停留片刻再清空。这是有意为之。包里最重要的是名称，而不是统一的风格。
 
-## Three ways to use it
+## 三种用法
 
-### 1. Open the library, pick, and send your picks to your AI
+### 1. 打开库、挑选，再交给你的 AI
 
-With the `motion-prompt` skill installed in Claude Code or Codex, asking is enough to open this gallery. You do not need to remember names or numbers. When you are not sure what something is called, have the library opened, the way you would look a word up in a dictionary.
+在 Claude Code 或 Codex 中安装 `motion-prompt` 技能后，只要开口请求就能打开这个画廊。不需要记住名称或编号。不确定某个东西叫什么时，像查字典一样把它调出来就行。
 
 ```sh
 npx skills add showheyohtaki/motion-prompt
 ```
 
-1. Ask your AI:
+1. 向 AI 提出请求：
    ```text
-   Open the motion-prompt library.
+   打开 motion-prompt 库。
    ```
-2. The gallery opens in your browser. Press "Pick" on the samples you want, as many as you like. The note field at the bottom of the screen takes a short line such as "for the opening title".
-3. Press "Send to AI" and your picks reach the AI. Go back to it and say what you want done:
+2. 浏览器里会打开画廊。在想用的示例上按「挑选」，数量不限。屏幕底部的备注栏可以写一句简短说明，比如「用于片头标题」。
+3. 按「发送给 AI」，你选中的内容就会传到 AI 那里。回到 AI 界面，说明你想做什么：
    ```text
-   Edit the opening of this video like this.
+   把这段视频的片头改成这样。
    ```
 
-The agent uses only what you picked. It fetches their specs and reference code and builds them into your video or site the way your project works. Name a kind, as in "show me the camera moves", and the gallery opens filtered to that field's packs (part 1 and part 2 together where there is one).
+智能体只会使用你选中的内容。它会取回对应的规格和参考代码，按你项目的做法把它们做进视频或网站里。如果你说出种类，比如「给我看镜头运动」，画廊会打开并筛选到该领域的包（有第 1、第 2 弹时两者都会显示）。
 
-For an AI without the skill, pick in the gallery, press "Copy picks" at the bottom of the screen and paste the text into the chat. It includes the demo and spec URLs.
+如果用的 AI 没装技能，可以在画廊里挑好后按屏幕底部的「复制所选」，把文本粘贴到对话里。其中包含示例和规格的链接。
 
-**When you know the numbers**, you can skip the gallery and ask by number:
+**如果你知道编号**，可以跳过画廊，直接用编号请求：
 
 ```text
-Use the motion-prompt skill with #012 and #045 to make this product video look professional.
+用 motion-prompt 技能的 #012 和 #045，把这段产品视频做得更专业。
 ```
 
 ```text
-Replace the part where the title appears with #005 from motion-prompt. Keep the length and the transitions before and after it.
+把标题出现的那段换成 motion-prompt 的 #005 效果。时长和前后的衔接保持不变。
 ```
 
 ```text
-Turn the camera move in motion-prompt #032 into an English prompt for Veo. The subject is a coffee cup on a desk.
+把 motion-prompt 的 #032 镜头运动写成给 Veo 的英文提示词。主体是桌上的咖啡杯。
 ```
 
-Other ways to install, and what the agent does, are in [Skill reference](#skill-reference) below.
+其他安装方式以及智能体会做什么，见下方[技能说明](#技能说明)。
 
-### 2. Look up the name and say it to your AI
+### 2. 查到名称，直接告诉 AI
 
-Open a [list](packs/README.md) or the gallery, find the thing you have in mind, and use its name in your prompt. Adding how long, how strong and what moves makes the result closer to what you want.
+打开[一览](packs/README.md)或画廊，找到你脑中的那个效果，把它的名称写进提示词。补上时长、强度和运动对象，结果会更接近你想要的样子。
 
 ```text
-Bring the title in with a mask reveal from below, 0.6 s, each line slightly after the one before.
+用遮罩显现让标题从下方浮现，0.6 秒，每行稍微错开。
 ```
 
 ```text
-Slow dolly in toward her face; move the camera, do not zoom.
+朝她的脸缓慢推进镜头；移动相机，不要用缩放。
 ```
 
-No install is needed for this. The names work in a coding AI, a video-generation model or a brief to a person.
+这样用不需要安装任何东西。名称在编码 AI、视频生成模型或写给人的需求说明里都能用。
 
-### 3. Make a version for your own field or language
+### 3. 制作自己领域、自己语言的版本
 
-[`make-your-own/`](make-your-own/README.md) has copy-and-paste prompts for a coding AI, a script that renders the videos, and the two finished examples (HTML source, three videos and a cheat-sheet image each).
+[`make-your-own/`](make-your-own/README.md) 里有可直接复制给编码 AI 的提示词、渲染视频的脚本，以及两个完整示例（各含 HTML 源码、三段视频和一张速查表图片）。
 
-| Goal | Prompt |
+| 目标 | 提示词 |
 |---|---|
-| The same videos in another language | [`01-translate.md`](make-your-own/prompts/en/01-translate.md) |
-| The names of your own field, with your own look | [`02-your-own-field.md`](make-your-own/prompts/en/02-your-own-field.md) |
-| The one-page cheat-sheet image | [`03-cheatsheet-image.md`](make-your-own/prompts/en/03-cheatsheet-image.md) |
+| 用另一种语言制作同样的视频 | [`01-translate.md`](make-your-own/prompts/en/01-translate.md) |
+| 用自己的视觉风格制作自己领域的名称 | [`02-your-own-field.md`](make-your-own/prompts/en/02-your-own-field.md) |
+| 制作一页式速查表图片 | [`03-cheatsheet-image.md`](make-your-own/prompts/en/03-cheatsheet-image.md) |
 
-The field does not have to be video. Lighting, sound, UI, photography, cooking, architecture: any field where knowing the name is what lets you ask for the thing.
+领域不一定是视频。照明、声音、UI、摄影、烹饪、建筑……只要「知道名称就能提出需求」的领域，都可以做。
 
-## Add the names of your field
+## 添加你所在领域的名称
 
-If you know a field well, please add its common language here, in your language. [CONTRIBUTING.md](CONTRIBUTING.md) explains how to add a pack or add a language to an existing pack, and what a name needs before it goes in. A coding AI can do most of the building with the prompts above.
+如果你熟悉某个领域，请把它的通用语言用你的语言加到这个库里。[CONTRIBUTING.md](CONTRIBUTING.md) 说明了如何添加新包或给现有包添加语言，以及一个名称需要满足什么条件才能收录。构建工作的大部分都可以用上面的提示词交给编码 AI 完成。
 
-## Original posts
+## 原始帖子
 
-The videos this started from (X, in Japanese):
+一切的起点是这些视频（X，日文）：
 
 - https://x.com/showheyohtaki/status/2108065874511077598
 - https://x.com/showheyohtaki/status/2109112248832503895
 - https://x.com/showheyohtaki/status/2109840044554891464
 
-The set from the first post (names of animations for websites and landing pages) is not in this repository yet. The `lp` pack is a different set. Some names overlap with that post (parallax, scroll snap and others), but the selection and the samples were made new for this repository. The `ui` pack is based on "UIパーツ名24" (24 UI part names), posted on X on October 10, and `photo` was also made new for this repository.
+第一篇帖子里的那组（网站和落地页动画的名称）还没有收录到这个仓库里。`lp` 包是另一组。其中有些名称与那篇帖子重合（如视差、滚动吸附等），但筛选和示例都是为这个仓库重新制作的。`ui` 包基于 10 月 10 日在 X 上发布的「UIパーツ名24」（24 个 UI 部件名称），`photo` 包也是为这个仓库新做的。
 
-## Skill reference
+## 技能说明
 
-Node.js 18 or later is required.
+需要 Node.js 18 或更高版本。
 
-### Install
+### 安装
 
-**With a prompt.** Paste this into Claude Code or Codex:
+**用提示词安装。** 把下面这段话粘贴到 Claude Code 或 Codex：
 
 ```text
-Read https://github.com/showheyohtaki/motion-prompt and install the motion-prompt skill in this environment. When it is installed, tell me how to use it in three lines.
+阅读 https://github.com/showheyohtaki/motion-prompt，并在这个环境里安装 motion-prompt 技能。装好后，用三行告诉我怎么用。
 ```
 
-**With a command.** This uses the `skills` installer, which works with Claude Code, Codex and other agents that read Agent Skills:
+**用命令安装。** `skills` 安装器可用于 Claude Code、Codex 以及其他支持 Agent Skills 的智能体：
 
 ```sh
 npx skills add showheyohtaki/motion-prompt
 ```
 
-**As a Claude Code plugin.**
+**作为 Claude Code 插件安装。**
 
 ```text
 /plugin marketplace add showheyohtaki/motion-prompt
 /plugin install motion-prompt@motion-prompt
 ```
 
-**By hand.** Copy the `skills/motion-prompt` folder to one of these places:
+**手动安装。** 把 `skills/motion-prompt` 文件夹复制到以下任一位置：
 
-| Location | Scope |
+| 位置 | 范围 |
 |---|---|
-| `~/.claude/skills/` | Claude Code, all projects |
-| `~/.agents/skills/` | Codex and others, all projects |
-| `.claude/skills/` in a project | Claude Code, that project only |
-| `.agents/skills/` in a project | Codex and others, that project only |
+| `~/.claude/skills/` | Claude Code，所有项目 |
+| `~/.agents/skills/` | Codex 等，所有项目 |
+| 项目中的 `.claude/skills/` | Claude Code，仅该项目 |
+| 项目中的 `.agents/skills/` | Codex 等，仅该项目 |
 
-### Install steps for agents
+### 面向智能体的安装步骤
 
-This section is for an AI agent that received the prompt in "With a prompt".
+本节供收到上面「用提示词安装」那段话的 AI 智能体阅读。
 
-1. Check that Node.js 18 or later is available with `node --version`.
-2. In the user's project folder, run the command below. If it asks which agent to install for, choose the one you are.
+1. 用 `node --version` 确认 Node.js 18 或更高版本可用。
+2. 在用户的项目文件夹中运行以下命令。如果询问要为哪个智能体安装，选择你自己。
    ```sh
    npx skills add showheyohtaki/motion-prompt -y
    ```
-3. If step 2 is not possible, fetch the repository and copy the folder. Copy to `.claude/skills/` if you are Claude Code and to `.agents/skills/` otherwise (or to `~/.claude/skills/` or `~/.agents/skills/` for all projects).
+3. 如果第 2 步不可行，就获取仓库并复制文件夹。如果你是 Claude Code，复制到 `.claude/skills/`，否则复制到 `.agents/skills/`（要在所有项目中使用则复制到 `~/.claude/skills/` 或 `~/.agents/skills/`）。
    ```sh
    git clone --depth 1 https://github.com/showheyohtaki/motion-prompt.git /tmp/motion-prompt
    mkdir -p .claude/skills
    cp -R /tmp/motion-prompt/skills/motion-prompt .claude/skills/
    ```
-4. Confirm the install. Replace `<skill-dir>` with the path where the skill was installed (the one with `SKILL.md` in it). It worked if the data source and the element count are printed.
+4. 确认安装成功。把 `<skill-dir>` 换成安装技能的路径（即含有 `SKILL.md` 的文件夹）。能看到数据来源和要素件数就说明成功了。
    ```sh
    node <skill-dir>/scripts/motion-prompt.mjs info
    ```
-   Exit code 3 means the data source could not be reached. Get network permission and run it again.
-5. Read `<skill-dir>/SKILL.md` and tell the user how to use the skill in three lines. For example:
-   - Say "open the motion-prompt library" and the gallery opens. Press "Pick" on what you want, then "Send to AI".
-   - Then say what to do with them, for example "edit the opening of this video like this".
-   - If you know the numbers, you can also ask directly: "use #012 and #045".
+   退出码 3 表示无法访问数据来源。取得网络许可后重试。
+5. 阅读 `<skill-dir>/SKILL.md`，用三行向用户说明用法。例如：
+   - 说「打开 motion-prompt 库」，画廊会打开。按想要的示例上的「挑选」，再按「发送给 AI」。
+   - 然后说明想做什么，比如「把这段视频的片头改成这样」。
+   - 如果知道编号，也可以直接说「用 #012 和 #045」。
 
-Do not change existing settings files or other skills.
+不要修改已有的设置文件或其他技能。
 
-### What the agent does
+### 智能体会做什么
 
-- When you ask for the library, it opens the gallery in your browser and waits (up to 15 minutes) until you pick and press "Send to AI".
-- It works out how your project produces video: Canvas, Remotion, CSS, After Effects, or prompts for a video-generation model.
-- It uses what you picked, or the numbers you gave, and nothing else. When you have not chosen, it suggests opening the gallery; if you ask it to choose, it searches the catalog for each scene.
-- It rebuilds those moves in your project. Timings, easing and amounts stay as published, while the words, colors and images become yours.
-- Its reply ends with a list of the numbers it used, the scene each went into, what it changed, and a link to each sample.
+- 当你要求打开库时，它会在浏览器中打开画廊，并等待你挑选并按「发送给 AI」（最多 15 分钟）。
+- 它会弄清你的项目如何产出视频：Canvas、Remotion、CSS、After Effects，还是面向视频生成模型的提示词。
+- 它只使用你选中的内容或你给出的编号，不会多加别的。如果你还没选择，它会建议打开画廊；如果你让它来挑，它会在目录中按场景检索。
+- 它会在你的项目里重建这些效果。时间、缓动和幅度保持发布时的数值，文字、颜色和图片则换成你自己的。
+- 它的回复最后会列出所用的编号、分别用在哪个场景、做了哪些改动，以及每个示例的链接。
 
-### How it works
+### 工作原理
 
-- One element is one function, `cells[i](ctx, w, h, u)`. `ctx` is a Canvas 2D context, `w` and `h` are the card size, and `u` is the time in seconds within the cycle.
-- The picture depends only on `u`. The function does not read the clock or use random numbers when it draws, so live playback and frame-by-frame rendering give the same frames.
-- Colors, sizes, the cycle length and shared helper functions are collected in a "kit" for each pack. An element needs the kit of its pack.
-- There are no external libraries.
+- 一个要素就是一个函数：`cells[i](ctx, w, h, u)`。`ctx` 是 Canvas 2D 上下文，`w` 和 `h` 是卡片尺寸，`u` 是周期内的秒数。
+- 画面只由 `u` 决定。函数绘制时不读取当前时间、也不使用随机数，因此实时播放与逐帧渲染得到的画面一致。
+- 颜色、尺寸、周期和共用的辅助函数集中放在每个包的「kit」里。使用某个要素时，需要同时载入其所属包的 kit。
+- 不依赖任何外部库。
 
-Three files make up the skill: the instructions (`SKILL.md`), notes on moving an element into each kind of video project (`references/porting.md`), and a Node script that looks elements up (`scripts/motion-prompt.mjs`, standard library only).
+技能由三个文件组成：说明（`SKILL.md`）、把要素移植到各类视频项目的笔记（`references/porting.md`），以及一个查询要素的 Node 脚本（`scripts/motion-prompt.mjs`，仅使用标准库）。
 
-| Command | What it does |
+| 命令 | 作用 |
 |---|---|
-| `pick` / `pick --pack camera` | opens the gallery and prints what arrives with "Send to AI": numbers, names, specs and your note. Waits up to 15 minutes |
-| `search typewriter text` / `search 文字 登場` | finds elements for a scene (English or Japanese words) |
-| `list` / `list --pack motion` | an overview of all packs, or one pack listed element by element |
-| `get 12 #045` | prints the spec and then the code for those numbers (8 at most in one call) |
-| `kit motion` | the shared code of a pack |
-| `prompt 12` | the copy-paste prompt for an element |
-| `info` | shows where data is coming from, how much there is, and where it is cached |
+| `pick` / `pick --pack camera` | 打开画廊，并打印「发送给 AI」带来的内容：编号、名称、规格和备注。最多等待 15 分钟 |
+| `search typewriter text` / `search 文字 登場` | 按场景查找要素（支持英文或日文关键词） |
+| `list` / `list --pack motion` | 所有包的概览，或某个包逐项列出 |
+| `get 12 #045` | 打印所选编号的规格和代码（一次最多 8 个） |
+| `kit motion` | 某个包的共用代码 |
+| `prompt 12` | 某个要素的可复制提示词 |
+| `info` | 显示数据来源、数量、版本和缓存位置 |
 
-The script makes GET requests for the text files below and nothing else. Nothing from your project is uploaded. `pick` also opens a temporary listener on your own machine (127.0.0.1) that receives only the numbers and note sent by "Send to AI" in the gallery.
+该脚本只对下列文本文件发起 GET 请求，不做其他事。你的项目里没有任何内容会被上传。`pick` 还会在你本机（127.0.0.1）开一个临时监听端口，只接收画廊里「发送给 AI」发来的编号和备注。
 
 1. `https://showheyohtaki.github.io/motion-prompt/api/v1/`
-2. if that is unreachable: `https://raw.githubusercontent.com/showheyohtaki/motion-prompt/main/api/v1/`
+2. 如果上面不可达：`https://raw.githubusercontent.com/showheyohtaki/motion-prompt/main/api/v1/`
 
-| File | Contents |
+| 文件 | 内容 |
 |---|---|
-| `catalog.json` | version, count, packs, and every element's names, meaning, summary, spec and tags |
-| `{ja,en}/catalog.tsv` | the index as tab-separated text (id, pack, category, title, tags, summary) |
-| `{ja,en}/e/{id}.txt` | a single element: attribution line, what it shows, the spec, then its code |
-| `{ja,en}/p/{id}.txt` | the copy-paste prompt for one element |
-| `kit/{pack}.js` | the shared code of a pack |
+| `catalog.json` | 版本、数量、包，以及每个要素的名称、含义、摘要、规格和标签 |
+| `{ja,en}/catalog.tsv` | 制表符分隔的索引，每行一个要素（id、pack、category、title、tags、summary） |
+| `{ja,en}/e/{id}.txt` | 单个要素：署名行、展示内容、规格和代码 |
+| `{ja,en}/p/{id}.txt` | 单个要素的可复制提示词 |
+| `kit/{pack}.js` | 包的共用代码 |
 
-If you clone this whole repository, the CLI reads the local `api/v1` first and needs no network. Downloaded data is kept on disk, and the saved copy is used when the source cannot be reached.
+如果你克隆整个仓库，CLI 会优先读取本地的 `api/v1`，无需联网。下载的数据会保存在磁盘上；当数据源不可达时，会使用已保存的副本。
 
-| Variable | Default |
+| 环境变量 | 默认值 |
 |---|---|
-| `MOTION_PROMPT_BASE` | read from here instead of the default sources: a local folder or a URL, several separated by commas |
-| `MOTION_PROMPT_CACHE` | where downloads are kept; `~/.cache/motion-prompt`, or the system temp folder when the home folder is read-only |
-| `MOTION_PROMPT_TTL` | how long a saved catalog is trusted, in seconds; `21600` (6 hours) |
+| `MOTION_PROMPT_BASE` | 改用其他来源：本地文件夹或 URL，多个用逗号分隔 |
+| `MOTION_PROMPT_CACHE` | 下载内容的存放位置；默认 `~/.cache/motion-prompt`，主目录只读时改用系统临时文件夹 |
+| `MOTION_PROMPT_TTL` | 已保存目录的可信时长（秒）；`21600`（6 小时） |
 
-### Run the gallery yourself
+### 在本地运行画廊
 
 ```sh
 git clone https://github.com/showheyohtaki/motion-prompt.git
@@ -246,22 +245,22 @@ cd motion-prompt
 python3 -m http.server 8000
 ```
 
-Open `http://localhost:8000/` to see the gallery (`index.html`). In a clone, `node skills/motion-prompt/scripts/motion-prompt.mjs pick --local` opens your local copy of the gallery for picking. The file formats are described in [FORMAT.md](FORMAT.md).
+在浏览器打开 `http://localhost:8000/` 即可看到画廊（`index.html`）。在克隆的仓库中，可以用 `node skills/motion-prompt/scripts/motion-prompt.mjs pick --local` 打开本地画廊进行挑选。文件格式见 [FORMAT.md](FORMAT.md)。
 
-## License
+## 许可
 
 [MIT](LICENSE) © 2026 Shohei Ohtaki
 
-Commercial use is allowed, for the code, the videos and the images. When you use an element's code, keep its first line (`// Motion Prompt #ID · MIT License (c) 2026 Shohei Ohtaki · …`).
+代码、视频和图片都允许商用。使用某个要素的代码时，请保留第一行（`// Motion Prompt #ID · MIT License (c) 2026 Shohei Ohtaki · …`）。
 
-To ask for something to be removed or corrected, use the [removal or correction form](https://github.com/showheyohtaki/motion-prompt/issues/new?template=3-removal.yml). We act on it as soon as the request is confirmed.
+如需申请删除或更正，请使用[删除或更正表单](https://github.com/showheyohtaki/motion-prompt/issues/new?template=3-removal.yml)。请求一经确认，我们会尽快处理。
 
-## Acknowledgements
+## 致谢
 
-The idea of pairing a gallery of live examples with an agent skill comes from [Lucian UX/UI Prompt](https://lucianlabs.dev/uxui-prompt/). The CLI's command set and the layout of the static data files follow that project too; see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+把可交互示例画廊与智能体技能结合的想法来自 [Lucian UX/UI Prompt](https://lucianlabs.dev/uxui-prompt/)。CLI 的命令设计和静态数据文件的布局也参考了该项目，见 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)。
 
-The name lists in other languages began with translations from [@daddydanielt](https://github.com/daddydanielt) (Traditional Chinese), [@herberthcr](https://github.com/herberthcr) (Spanish) and [@xhonye](https://github.com/xhonye) (Simplified Chinese). Thank you.
+其他语言的一览最初由 [@daddydanielt](https://github.com/daddydanielt)（繁体中文）、[@herberthcr](https://github.com/herberthcr)（西班牙文）和 [@xhonye](https://github.com/xhonye)（简体中文）翻译而来。感谢他们。
 
-## Author
+## 作者
 
-Shohei Ohtaki (株式会社デイトラ) / X [@showheyohtaki](https://x.com/showheyohtaki)
+大滝昇平（株式会社デイトラ） / X [@showheyohtaki](https://x.com/showheyohtaki)

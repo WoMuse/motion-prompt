@@ -21,7 +21,7 @@ node <skill-dir>/scripts/motion-prompt.mjs <command>
 
 | Command | Use |
 |---|---|
-| `pick` | Opens the gallery in the user's browser and waits until they press 「AIに渡す」 / "Send to AI". Prints the picked elements in order (number, names, meaning, how to ask, spec, demo link) and the user's note, then exits. `--pack <pack>` opens it filtered to one pack, or to several joined by commas (`--pack camera,camera2`), `--lang ja` in Japanese, `--timeout <seconds>` (default 900), `--no-open` only prints the URL, `--local` serves the gallery from a full clone of the repository. See [Let the user pick](#let-the-user-pick). |
+| `pick` | Opens the gallery in the user's browser and waits until they press 「AIに渡す」 / "Send to AI". Prints the picked elements in order (number, names, meaning, how to ask, spec, demo link) and the user's note, then exits. `--pack <pack>` opens it filtered to one pack, or to several joined by commas (`--pack camera,camera2`), `--lang ja` in Japanese, `--lang zh-Hans` in Simplified Chinese, `--timeout <seconds>` (default 900), `--no-open` only prints the URL, `--local` serves the gallery from a full clone of the repository. See [Let the user pick](#let-the-user-pick). |
 | `search <words...>` | Ranks elements against a few words describing one scene's motion. English and Japanese both work: `search typewriter text`, `search 文字 登場`. Narrow with `--pack <pack>`; ask for more rows with `--limit 20`. |
 | `list` | An overview: each pack, its categories and how many elements they hold. With `--pack <pack>` it prints that pack's elements one per line (several packs joined by commas, `--pack camera,camera2`, are listed together). |
 | `get <id> [<id>...]` | Prints each element's spec followed by its code. One call takes at most 8 IDs. Accepts `12`, `012`, `#012` or a demo URL. |
@@ -29,7 +29,7 @@ node <skill-dir>/scripts/motion-prompt.mjs <command>
 | `prompt <id>` | The ready-made copy-paste prompt for one element. |
 | `info` | Where the data is being read from, how many elements it holds, its version and where the cache lives. Run it first when something looks wrong. |
 
-`--lang ja` gives Japanese names and text; the default is `--lang en`, and `search` switches to Japanese by itself when the words are Japanese (`pick` prints in the language the user browsed in, unless you pass `--lang`). `--out <dir>` writes files instead of printing them (`get`, `kit`, `prompt`). `--refresh` skips the disk cache.
+`--lang ja` gives Japanese names and text, `--lang zh-Hans` gives Simplified Chinese; the CLI default is `--lang en`, and `search` switches to Japanese by itself when the words are Japanese (the gallery itself now opens in Simplified Chinese by default, and `pick` prints in the language the user browsed in, unless you pass `--lang`). `--out <dir>` writes files instead of printing them (`get`, `kit`, `prompt`). `--refresh` skips the disk cache.
 
 ## Let the user pick
 

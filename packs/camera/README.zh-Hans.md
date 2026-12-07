@@ -47,6 +47,6 @@
 | [#047](https://showheyohtaki.github.io/motion-prompt/#047) | **J 型剪辑** | J-cut | 下一场景的声音先于画面进入 | 用 J 型剪辑先引入下一场景的海浪声，再切换到海面。 |
 | [#048](https://showheyohtaki.github.io/motion-prompt/#048) | **L 型剪辑** | L-cut | 前一场景的声音延续到下一画面 | 用 L 型剪辑保留她的说话声，同时切到听者的脸。 |
 
-点击编号可打开动态示例。单个术语的时间、缓动数值与参考代码位于： `api/v1/en/e/<id>.txt` ([#025](../../api/v1/en/e/025.txt)).
+点击编号可打开动态示例。单个术语的时间、缓动数值与参考代码位于： `api/v1/zh-Hans/e/<id>.txt` ([#025](../../api/v1/zh-Hans/e/025.txt)).
 
 [全部分类](../README.md)

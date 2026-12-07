@@ -45,6 +45,6 @@
 | [#215](https://showheyohtaki.github.io/motion-prompt/#215) | **合成器浪潮（Synthwave）** | Synthwave | 80年代风的霓虹网格与条纹夕阳 | 用合成器浪潮风格画一辆在海边公路上的跑车：紫色和青色的霓虹网格地面，加一颗带横条纹的大夕阳。 |
 | [#216](https://showheyohtaki.github.io/motion-prompt/#216) | **蓝图** | Blueprint | 蓝底白线的设计图 | 把新椅子的构想画成蓝图：蓝底白色细线，加少量尺寸线和辅助线。 |
 
-点击编号可打开动态示例。单个术语的时间、缓动数值与参考代码位于： `api/v1/en/e/<id>.txt` ([#193](../../api/v1/en/e/193.txt)).
+点击编号可打开动态示例。单个术语的时间、缓动数值与参考代码位于： `api/v1/zh-Hans/e/<id>.txt` ([#193](../../api/v1/zh-Hans/e/193.txt)).
 
 [全部分类](../README.md)

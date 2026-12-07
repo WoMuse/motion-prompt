@@ -1,0 +1,21 @@
+// Motion Prompt #198 · MIT License (c) 2026 Shohei Ohtaki · https://showheyohtaki.github.io/motion-prompt/#198
+//
+// 彩色铅笔画 / Colored pencil drawing
+// 分类: artstyle (图像生成常用的画风名称) · element 06 · 类别: 绘画与版画
+// 示例展示了什么: The same line drawing becomes a hand-drawn colored pencil picture, with layered fine strokes and white paper grain showing through.
+// 运动规格:
+//   - Medium: colored pencils on paper
+//   - Look: color built up from layered fine strokes; the paper grain shows through in white
+//   - Sample: the same base sketch (a line drawing of a house, a tree and the sun on a hill) was given to an image model as a reference and redrawn in this style. A diagonal wipe turns the sketch into the style from 0.5 s to 1.35 s, the picture slowly zooms to 1.045x until 4.0 s, and it fades back to the sketch from 4.0 s to 4.5 s (one pass = 4.7 s, cubic ease-in-out)
+// 适用场景: For friendly, hand-drawn illustrations, including ones for children.
+// 标签: colored pencil, pencil drawing, hand-drawn, paper texture, sketch, crayon
+// 尺寸: 539x208 px · 周期: 4.7 s
+// 依赖: kit artstyle -> https://showheyohtaki.github.io/motion-prompt/api/v1/kit/artstyle.js
+// 动态示例: https://showheyohtaki.github.io/motion-prompt/#198
+//
+// cells[i](k, w, h, u)：k = CanvasRenderingContext2D（调用方已清空并包在 save/restore 中），w、h = 尺寸，u = 周期内的秒数（0 <= u < cycle）。画面只由 u 决定。
+// 下面是要素代码。CELLS、常量和辅助函数都在 kit 中。
+
+// @element 06
+// 色鉛筆画: 紙の目に残る細い線の重なり
+CELLS[5] = (k, w, h, u) => gafu(k, w, h, u, '06');

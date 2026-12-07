@@ -66,7 +66,7 @@ Usage: node motion-prompt.mjs <command> [options]
   info                  data source, counts, version, cache folder
 
 Options:
-  --lang ja|en          language of names and text (default en; Japanese search words switch to ja)
+  --lang ja|en|zh-Hans  language of names and text (default en; Japanese search words switch to ja)
   --pack <pack[,pack]>  pick, search, list: one pack, or several joined by commas (a field's part 1 and part 2 together)
   --out <dir>           write files into <dir> instead of printing (get, prompt, kit)
   --refresh             ignore the disk cache
@@ -522,6 +522,13 @@ const PICK_TEXT = {
     none: 'None of the picked numbers is in the catalog', other: 'This address belongs to another request',
     otherBody: 'Send your picks with "Send to AI" in the gallery that your AI opened.',
   },
+  'zh-Hans': {
+    done: '已发送给你的 AI', close: '可以关闭此页面了。回到 AI 那边，告诉它如何使用这些选择。',
+    ignored: '不在目录中，因此没有发送: ', bad: '无法读取所选内容',
+    badBody: '回到画廊再按一次「发送给 AI」。你的 AI 还在等待。',
+    none: '所选编号都不在目录中', other: '这个地址属于另一个请求',
+    otherBody: '请在 AI 打开的画廊里用「发送给 AI」提交你的选择。',
+  },
 };
 
 function waitForPick(server, { port, token, root, cat, flags, timeoutSec }) {
@@ -547,7 +554,8 @@ function waitForPick(server, { port, token, root, cat, flags, timeoutSec }) {
       try { url = new URL(req.url, origin); } catch { return send(res, 400, 'Bad request'); }
       const q = url.searchParams;
       if (url.pathname === '/' && q.has('t')) {
-        const lang = flags.lang || (q.get('lang') === 'ja' ? 'ja' : q.get('lang') === 'en' ? 'en' : 'en');
+        const sentLang = q.get('lang');
+        const lang = flags.lang || (sentLang === 'ja' || sentLang === 'en' || sentLang === 'zh-Hans' ? sentLang : 'en');
         const T = PICK_TEXT[lang];
         const given = Buffer.from(String(q.get('t')));
         const want = Buffer.from(token);
@@ -585,7 +593,7 @@ function waitForPick(server, { port, token, root, cat, flags, timeoutSec }) {
 }
 
 function printPick(cat, { ids, unknown, note, lang }) {
-  const other = lang === 'ja' ? 'en' : 'ja';
+  const other = lang === 'ja' ? 'en' : lang === 'zh-Hans' ? 'en' : 'ja';
   const out = [`The user picked ${ids.length} element${ids.length === 1 ? '' : 's'} in the Motion Prompt gallery, in this order.`];
   out.push(note ? `Note from the user: ${note}` : 'Note from the user: (none)');
   out.push('');
@@ -608,7 +616,7 @@ function printPick(cat, { ids, unknown, note, lang }) {
 }
 
 async function cmdPick(store, args, flags) {
-  if (args.length) throw new CliError(EXIT.USAGE, 'pick takes no ids or words. Options: --pack <pack> --lang ja|en --timeout <seconds> --no-open --local');
+  if (args.length) throw new CliError(EXIT.USAGE, 'pick takes no ids or words. Options: --pack <pack> --lang ja|en|zh-Hans --timeout <seconds> --no-open --local');
   const timeoutSec = flags.timeout === undefined ? PICK_TIMEOUT : Number(flags.timeout);
   if (!Number.isFinite(timeoutSec) || timeoutSec < 1 || timeoutSec > 86400) throw new CliError(EXIT.USAGE, '--timeout must be a number of seconds between 1 and 86400.');
   const root = flags.local ? repoRoot() : null;
@@ -642,7 +650,7 @@ async function main() {
   const { flags, command, args } = parseArgs(process.argv.slice(2));
   if (flags.version) { console.log(VERSION); return; }
   if (flags.help || !command || command === 'help') { console.log(HELP); return; }
-  if (flags.lang && !['ja', 'en'].includes(flags.lang)) throw new CliError(EXIT.USAGE, '--lang must be ja or en.');
+  if (flags.lang && !['ja', 'en', 'zh-Hans'].includes(flags.lang)) throw new CliError(EXIT.USAGE, '--lang must be ja, en or zh-Hans.');
   const lang = flags.lang || (command === 'search' && HAS_JA.test(args.join(' ')) ? 'ja' : 'en');
   const store = new Store({ refresh: flags.refresh });
   switch (command) {

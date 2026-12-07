@@ -47,6 +47,6 @@
 | [#143](https://showheyohtaki.github.io/motion-prompt/#143) | **爆炸图** | Exploded view | 零件分离，展示内部结构 | 展示产品的爆炸图：4 个零件在 1 s 内分开，并分别标上名称。 |
 | [#144](https://showheyohtaki.github.io/motion-prompt/#144) | **分屏** | Split screen | 分割画面，同时展示多个场景 | 用分屏同时展示三个场景：从一个画面分成两个，再分成三个，每步 0.5 s。 |
 
-点击编号可打开动态示例。单个术语的时间、缓动数值与参考代码位于： `api/v1/en/e/<id>.txt` ([#121](../../api/v1/en/e/121.txt)).
+点击编号可打开动态示例。单个术语的时间、缓动数值与参考代码位于： `api/v1/zh-Hans/e/<id>.txt` ([#121](../../api/v1/zh-Hans/e/121.txt)).
 
 [全部分类](../README.md)

@@ -1,0 +1,21 @@
+// Motion Prompt #197 · MIT License (c) 2026 Shohei Ohtaki · https://showheyohtaki.github.io/motion-prompt/#197
+//
+// 点彩画 / Pointillism
+// 分类: artstyle (图像生成常用的画风名称) · element 05 · 类别: 绘画与版画
+// 示例展示了什么: The same line drawing becomes a picture made only of dots of color; sky, house, tree and ground are all built from clearly visible, fairly large dots.
+// 运动规格:
+//   - Technique: only dots of color placed side by side; no lines or filled areas
+//   - Dot size: large enough to stay visible on a small card (tiny dots read as watercolor)
+//   - Sample: the same base sketch (a line drawing of a house, a tree and the sun on a hill) was given to an image model as a reference and redrawn in this style. A diagonal wipe turns the sketch into the style from 0.5 s to 1.35 s, the picture slowly zooms to 1.045x until 4.0 s, and it fades back to the sketch from 4.0 s to 4.5 s (one pass = 4.7 s, cubic ease-in-out)
+// 适用场景: For a bright picture with a hand-made, rhythmic texture.
+// 标签: pointillism, dots, stipple, painting, texture, colorful
+// 尺寸: 539x208 px · 周期: 4.7 s
+// 依赖: kit artstyle -> https://showheyohtaki.github.io/motion-prompt/api/v1/kit/artstyle.js
+// 动态示例: https://showheyohtaki.github.io/motion-prompt/#197
+//
+// cells[i](k, w, h, u)：k = CanvasRenderingContext2D（调用方已清空并包在 save/restore 中），w、h = 尺寸，u = 周期内的秒数（0 <= u < cycle）。画面只由 u 决定。
+// 下面是要素代码。CELLS、常量和辅助函数都在 kit 中。
+
+// @element 05
+// 点描: 小さな色の点を並べて描く
+CELLS[4] = (k, w, h, u) => gafu(k, w, h, u, '05');

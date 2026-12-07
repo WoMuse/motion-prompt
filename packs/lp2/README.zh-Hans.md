@@ -47,6 +47,6 @@
 | [#167](https://showheyohtaki.github.io/motion-prompt/#167) | **向下滚动提示** | Scroll-down cue | 持续循环、引导向下滚动的动画 | 在首屏下方加入向下滚动提示：鼠标轮廓内的小圆点约每 1.5 s 向下移动并消失，循环播放。 |
 | [#168](https://showheyohtaki.github.io/motion-prompt/#168) | **背景视频** | Background video | 首屏背景中播放视频 | 首屏使用背景视频：静音循环播放，左侧叠加深色渐变，保证标题清晰可读。 |
 
-点击编号可打开动态示例。单个术语的时间、缓动数值与参考代码位于： `api/v1/en/e/<id>.txt` ([#145](../../api/v1/en/e/145.txt)).
+点击编号可打开动态示例。单个术语的时间、缓动数值与参考代码位于： `api/v1/zh-Hans/e/<id>.txt` ([#145](../../api/v1/zh-Hans/e/145.txt)).
 
 [全部分类](../README.md)

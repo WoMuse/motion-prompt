@@ -45,6 +45,6 @@
 | [#071](https://showheyohtaki.github.io/motion-prompt/#071) | **徽标** | Badge | 用小圆点或数字显示数量 | 页头铃铛上显示未读数徽标，数量增加时弹跳 0.3 s，打开后消失。 |
 | [#072](https://showheyohtaki.github.io/motion-prompt/#072) | **空状态** | Empty state | 列表没有内容时显示的界面 | 列表为空时显示空状态：线描图标、“暂无内容”和添加按钮，用 0.35 s 淡入。 |
 
-点击编号可打开动态示例。单个术语的时间、缓动数值与参考代码位于： `api/v1/en/e/<id>.txt` ([#049](../../api/v1/en/e/049.txt)).
+点击编号可打开动态示例。单个术语的时间、缓动数值与参考代码位于： `api/v1/zh-Hans/e/<id>.txt` ([#049](../../api/v1/zh-Hans/e/049.txt)).
 
 [全部分类](../README.md)

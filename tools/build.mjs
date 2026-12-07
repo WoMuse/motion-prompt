@@ -16,7 +16,7 @@ const SITE = 'https://showheyohtaki.github.io/motion-prompt/';
 const REPO = 'https://github.com/showheyohtaki/motion-prompt';
 const LICENCE = 'MIT License (c) 2026 Shohei Ohtaki';
 const VERSION = 1;
-const LANGS = ['ja', 'en'];   // languages of the gallery, the API folders and the copyable prompt
+const LANGS = ['ja', 'en', 'zh-Hans'];   // languages of the gallery, the API folders and the copyable prompt
 const BASE_LANG = 'en';       // every text field needs this one; any other language code is optional
 
 const args = process.argv.slice(2);
@@ -58,6 +58,22 @@ function mpPrompt(el, packTitle, lang) {
       'Reference implementation (Canvas 2D, a function whose picture depends only on the time): ' + ref,
       'Shared helper code: ' + kit,
       'Keep the shapes, timing and easing values of the reference implementation as they are, and change only the text, colours and assets to fit what I am making.'
+    ]).join('\n');
+  }
+  if (lang === 'zh-Hans') {
+    return [
+      '请使用「' + el.name['zh-Hans'] + '」' + (el.name['zh-Hans'] === el.name.en ? '' : '（' + el.name.en + '）') + '，这是「' + packTitle + '」中的一个名称。',
+      'Motion Prompt #' + el.id,
+      ''
+    ].concat(mean ? ['含义: ' + mean] : [], [
+      '示例展示了什么: ' + el.summary['zh-Hans'],
+      '规格:',
+      spec,
+      '适用场景: ' + el.use['zh-Hans'],
+      '',
+      '参考实现（Canvas 2D，画面只由时间决定的函数）: ' + ref,
+      '共用辅助代码: ' + kit,
+      '保留参考实现的形状、时序和缓动数值，只把其中的文字、颜色和素材换成我正在做的东西。'
     ]).join('\n');
   }
   return [
@@ -355,12 +371,15 @@ const T = {
   en: { what: 'What happens', spec: 'Motion spec', use: 'When to use it', size: 'Size', cycle: 'Cycle', needs: 'Needs', demo: 'Live demo', pack: 'Pack', cat: 'Category', tags: 'Tags',
     sig: 'cells[i](k, w, h, u): k = CanvasRenderingContext2D (already cleared and wrapped in save/restore by the caller), w,h = size, u = seconds in [0, cycle). The picture depends only on u.',
     code: 'Element code starts here. CELLS, constants and helpers live in the kit.' },
+  'zh-Hans': { what: '示例展示了什么', spec: '运动规格', use: '适用场景', size: '尺寸', cycle: '周期', needs: '依赖', demo: '动态示例', pack: '分类', cat: '类别', tags: '标签',
+    sig: 'cells[i](k, w, h, u)：k = CanvasRenderingContext2D（调用方已清空并包在 save/restore 中），w、h = 尺寸，u = 周期内的秒数（0 <= u < cycle）。画面只由 u 决定。',
+    code: '下面是要素代码。CELLS、常量和辅助函数都在 kit 中。' },
 };
 
 function elementTxt(el, lang) {
   const t = T[lang], p = packOf[el.pack];
   const cat = p.categories.find(c => c.slug === el.category);
-  const name = lang === 'ja' ? `${el.name.ja} / ${el.name.en}` : `${el.name.en} / ${el.name.ja}`;
+  const name = lang === 'ja' ? `${el.name.ja} / ${el.name.en}` : lang === 'zh-Hans' ? `${el.name['zh-Hans']} / ${el.name.en}` : `${el.name.en} / ${el.name.ja}`;
   const head = [
     `Motion Prompt #${el.id} · ${LICENCE} · ${SITE}#${el.id}`,
     '',
@@ -388,7 +407,7 @@ function kitJs(p) {
     `Motion Prompt ${range} · ${LICENCE} · ${SITE}#${p.first}`,
     '',
     `Kit for pack "${p.pack}" (${p.title.en} / ${p.title.ja}): the constants and helpers its elements share.`,
-    `Elements ${range} · ${W}x${H} px · cycle ${C} s. Element code: ${SITE}api/v1/en/e/<id>.txt (or /ja/).`,
+    `Elements ${range} · ${W}x${H} px · cycle ${C} s. Element code: ${SITE}api/v1/en/e/<id>.txt (or /ja/, /zh-Hans/).`,
     ...(p.fonts.length ? [`Fonts used: ${p.fonts.map(f => `${f.family} (${SITE}packs/${p.pack}/${f.url})`).join(', ')}. Load them before drawing.`] : []),
     ...(p.images ? [`Images used: ${p.images.length} files under ${SITE}packs/${p.pack}/img/. The kit loads them itself (from the folder of pack.js, or from that URL when pasted on its own); \`ready\` resolves when they have arrived, and until then every cell draws a plain background.`] : []),
     '',
@@ -414,7 +433,7 @@ function catalogTsv(lang) {
   const head = `# Motion Prompt catalog (${lang}) · ${catalog.count} elements · ${SITE} · columns: id\tpack\tcategory\ttitle\ttags\tsummary`;
   const rows = catalog.elements.map(el => {
     const cat = packOf[el.pack].categories.find(c => c.slug === el.category);
-    const title = lang === 'ja' ? `${el.name.ja} (${el.name.en})` : `${el.name.en} (${el.name.ja})`;
+    const title = lang === 'ja' ? `${el.name.ja} (${el.name.en})` : lang === 'zh-Hans' ? `${el.name['zh-Hans']} (${el.name.en})` : `${el.name.en} (${el.name.ja})`;
     return [el.id, el.pack, cat ? cat[lang] : el.category, title, el.tags.join(','), el.summary[lang]].map(tsvCell).join('\t');
   });
   return [head, ...rows].join('\n') + '\n';

@@ -70,6 +70,66 @@
       outDemo: '見本', outSpec: '仕様とコード', outNote: 'メモ',
       outEnd: '詳しい仕様は motion-prompt スキルの get で取れます（スキルが入っていなければ、各行の「仕様とコード」のURLを読んでください）。',
     },
+    'zh-Hans': {
+      title: 'Motion Prompt｜让 AI 制作东西时用的「名称」库',
+      skip: '跳转到示例列表', navLabel: '站内导航', navHow: '使用方法', navFound: '案例', langLabel: '语言',
+      themeToDark: '切换到深色模式', themeToLight: '切换到浅色模式',
+      eyebrow: '让 AI 制作东西时用的「名称」库',
+      h1: '给<wbr>指挥<wbr>AI 的<wbr>创意总监',
+      lead: '收录动态图形、镜头运动、UI 组件、落地页与网页效果、照片质感、画风、演示文稿图解与图表等 {n} 个名称，每个都有动态示例。复制提示词时，动效规格与参考实现也会一起带上。',
+      factMoves: '名称', factPacks: '分类', factLicense: '许可',
+      installSkillH: '安装技能',
+      installSkillP: '在终端运行下面的命令。之后对 AI 说「打开 motion-prompt 库」，就会打开这个画廊。选好后按「发送给 AI」，就会传给 AI。',
+      installPromptH: '用提示词安装',
+      installPromptP: '把下面的文字粘贴到 Claude Code 或 Codex，AI 就会安装技能并告诉你怎么用。',
+      installPrompt: '阅读 https://github.com/showheyohtaki/motion-prompt，在这个环境中安装 motion-prompt 技能。装好后，用三行告诉我怎么用。',
+      copy: '复制', copied: '已复制', copyFailed: '复制失败',
+      copyCmdLabel: '复制安装命令', copyInstallLabel: '复制安装用提示词',
+      galleryH: '示例列表', packFilterLabel: '按分类筛选', catFilterLabel: '按类别筛选',
+      all: '全部', allIn: '该分类全部',
+      searchLabel: '搜索示例', searchPh: '名称、编号或标签',
+      pause: '暂停', play: '播放', pauseLabel: '暂停全部示例', playLabel: '播放全部示例',
+      count: '{n} 个名称', countOf: '{n} / {total} 个名称',
+      empty: '没有找到。换个词或编号试试。',
+      openLabel: '打开 #{id} {name} 的详情', loadFailed: '无法加载',
+      howH: '使用方法',
+      s1h: '让 AI 打开库', s1p: '对装了 motion-prompt 技能的 AI 说「打开 motion-prompt 库」，这个画廊就会在浏览器中打开。',
+      s2h: '边看边选', s2p: '在想用的示例上按「挑选」，数量不限。选中的内容会排在屏幕底部，还可以写一句备注，比如「用于片头标题」。',
+      s3h: '发送给 AI，然后提需求', s3p: '按「发送给 AI」，所选内容就会传给 AI。接着说「把这段视频的片头改成这样」。这个按钮只会在 AI 打开库时出现。',
+      skillH: '这样对 AI 说',
+      skillP: '不需要记住名称或编号。不确定时，像查字典一样让 AI 打开库就行。',
+      say1: '打开 motion-prompt 库',
+      say2: '有哪些镜头运动？给我看看列表',
+      say3: '（选好并发送后）把这段视频的片头改成这样',
+      altH: '没有技能时，或已知编号时',
+      altP1: '对于没装技能的 AI，请粘贴屏幕底部「复制所选」生成的文字，里面有示例和规格的链接。只想用单个名称时，详情页里的「复制提示词」也可以。',
+      altP2: '如果知道编号，可以直接说「用 motion-prompt 的 #012 和 #045」。',
+      implH: '关于参考实现',
+      implP: '所有示例都是用 Canvas 2D 写的函数，画面只由时间决定，不依赖外部库。因为能逐帧绘制，也可以用来渲染视频。',
+      author: '作者', authorName: '大滝昇平',
+      thanks1: '动态示例加可复制提示词的形式受到', thanks2: '启发。谢谢。',
+      whyLink: '为什么做这个', makeLink: '制作自己领域、自己语言的版本', addLink: '添加你所在领域的名称', listLink: '名称一览（GitHub）',
+      removeP1: '如需删除或更正，请使用', removeLink: 'GitHub 的 Issue 表单', removeP2: '。确认后我们会尽快处理。',
+      dAsk: '向 AI 提出需求的示例',
+      ownP: '这里提供的只是示例。你也可以用同样的做法，为自己的领域、自己的语言制作名称示例。', ownLink: '制作方法与提示词（make-your-own）',
+      langsP: '名称一览还有西班牙文、简体中文和繁體中文版本。', langsLink: '五种语言的一览（GitHub）',
+      dSpec: '运动规格', dUse: '适用场景', tagsLabel: '标签', promptLabel: '将被复制的提示词',
+      copyPrompt: '复制提示词', copyCode: '复制代码', showCode: '查看代码',
+      prev: '上一个名称', next: '下一个名称', close: '关闭',
+      kitLink: '共用辅助代码（kit/{pack}.js）', txtLink: '带规格的代码（{id}.txt）',
+      codeLoading: '正在加载…', codeFailed: '无法加载代码。',
+      size: '{w}×{h} 像素 · 一个周期 {c} 秒',
+      pick: '挑选', picked: '已挑选', pickLabel: '挑选 #{id} {name}', unpickLabel: '取消 #{id} {name}',
+      trayCount: '已选 {n} 个', trayWait: 'AI 正在等待。选好后按「发送给 AI」。',
+      trayEmpty: '按下示例的「挑选」后，它们会出现在这里。',
+      noteLabel: '备注（可选）', notePh: '例如：用于片头标题',
+      send: '发送给 AI', sending: '正在发送给 AI…', copyPicked: '复制所选', shareUrl: '复制所选链接', clearAll: '全部取消',
+      pickedLive: '已选择 #{id} {name}，共 {n} 个。', unpickedLive: '已取消 #{id} {name}，共 {n} 个。',
+      clearedLive: '已取消全部选择。',
+      outIntro: '我从 motion-prompt 画廊中选了以下 {n} 个，请用它们来做修改。',
+      outDemo: '示例', outSpec: '规格与代码', outNote: '备注',
+      outEnd: '完整的规格可以用 motion-prompt 技能的 get 命令获取（没装技能时，请阅读每行的「规格与代码」链接）。',
+    },
     en: {
       title: 'Motion Prompt — a library of names for the things you ask an AI to make',
       skip: 'Skip to the gallery', navLabel: 'Site', navHow: 'How to use', navFound: 'Examples', langLabel: 'Language',
@@ -140,7 +200,7 @@
   var reduceMotion = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : { matches: false };
   var darkQuery = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : { matches: false };
   var state = {
-    lang: root.lang === 'en' ? 'en' : 'ja',
+    lang: root.lang === 'en' ? 'en' : root.lang === 'ja' ? 'ja' : 'zh-Hans',
     pack: 'all', cat: 'all', q: '',
     playing: !reduceMotion.matches,
     open: null,           // id shown in the detail view
@@ -155,13 +215,17 @@
 
   function t(key, vars) {
     var s = I18N[state.lang][key];
-    if (s == null) s = I18N.ja[key] || key;
+    if (s == null) s = I18N['zh-Hans'][key] || I18N.ja[key] || key;
     if (vars) Object.keys(vars).forEach(function (k) { s = s.split('{' + k + '}').join(vars[k]); });
     return s;
   }
   function names(el) {
-    var ja = state.lang === 'ja';
-    return { main: ja ? el.name.ja : el.name.en, sub: ja ? el.name.en : el.name.ja };
+    var lang = state.lang;
+    var zh = lang === 'zh-Hans';
+    return {
+      main: lang === 'ja' ? el.name.ja : zh ? (el.name['zh-Hans'] || el.name.en) : el.name.en,
+      sub: lang === 'ja' ? el.name.en : zh ? el.name.en : el.name.ja
+    };
   }
   function h(tag, attrs, kids) {
     var n = document.createElement(tag);
@@ -315,8 +379,8 @@
   function haystack(el) {
     var p = packBy[el.pack];
     var c = p.categories.filter(function (x) { return x.slug === el.category; })[0] || {};
-    return ['#' + el.id, el.id, String(+el.id), el.slug, el.pack, el.name.ja, el.name.en, el.meaning ? el.meaning.ja + ' ' + el.meaning.en : '', el.summary.ja, el.summary.en,
-      el.tags.join(' '), p.title.ja, p.title.en, c.ja || '', c.en || ''].join(' ').toLowerCase();
+    return ['#' + el.id, el.id, String(+el.id), el.slug, el.pack, el.name.ja, el.name.en, el.name['zh-Hans'] || '', el.meaning ? el.meaning.ja + ' ' + el.meaning.en + ' ' + (el.meaning['zh-Hans'] || '') : '', el.summary.ja, el.summary.en, el.summary['zh-Hans'] || '',
+      el.tags.join(' '), p.title.ja, p.title.en, p.title['zh-Hans'] || '', c.ja || '', c.en || '', c['zh-Hans'] || ''].join(' ').toLowerCase();
   }
   function matches(el) {
     if (state.pack !== 'all' && state.pack.split(',').indexOf(el.pack) < 0) return false; // one pack, or several joined by commas (camera,camera2)

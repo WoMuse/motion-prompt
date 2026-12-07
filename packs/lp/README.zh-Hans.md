@@ -45,6 +45,6 @@
 | [#095](https://showheyohtaki.github.io/motion-prompt/#095) | **动态渐变** | Animated gradient | 背景颜色持续移动和交融 | 首屏用橙蓝缓慢交融的动态渐变背景，每 10 s 循环一次。 |
 | [#096](https://showheyohtaki.github.io/motion-prompt/#096) | **悬浮动画** | Floating animation | 元素轻柔地上下浮动 | 给首屏的手机图加上悬浮动画：上下浮动 8 px，每 2.4 s 往返一次。 |
 
-点击编号可打开动态示例。单个术语的时间、缓动数值与参考代码位于： `api/v1/en/e/<id>.txt` ([#073](../../api/v1/en/e/073.txt)).
+点击编号可打开动态示例。单个术语的时间、缓动数值与参考代码位于： `api/v1/zh-Hans/e/<id>.txt` ([#073](../../api/v1/zh-Hans/e/073.txt)).
 
 [全部分类](../README.md)

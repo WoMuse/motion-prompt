@@ -47,6 +47,6 @@
 | [#263](https://showheyohtaki.github.io/motion-prompt/#263) | **半色调** | Halftone | 用网点的大小呈现画面 | 把主视觉做成半色调：8px间距的网点按亮度决定大小，深蓝和中蓝两层网点以不同角度叠加。 |
 | [#264](https://showheyohtaki.github.io/motion-prompt/#264) | **CRT 显像管效果** | CRT effect | 用扫描线和光晕做出老式显像管的感觉 | 把游戏发布页面做成CRT显像管效果：每3px一条扫描线，红蓝色差，一条亮带从上往下滚动，四角变暗。 |
 
-点击编号可打开动态示例。单个术语的时间、缓动数值与参考代码位于： `api/v1/en/e/<id>.txt` ([#241](../../api/v1/en/e/241.txt)).
+点击编号可打开动态示例。单个术语的时间、缓动数值与参考代码位于： `api/v1/zh-Hans/e/<id>.txt` ([#241](../../api/v1/zh-Hans/e/241.txt)).
 
 [全部分类](../README.md)

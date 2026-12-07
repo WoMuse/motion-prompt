@@ -47,6 +47,6 @@
 | [#023](https://showheyohtaki.github.io/motion-prompt/#023) | **故障效果** | Glitch | 画面像发生故障一样错位和分色 | 给标题添加 0.3 s 的轻微故障效果，少量分色，不要闪屏。 |
 | [#024](https://showheyohtaki.github.io/motion-prompt/#024) | **冲击震动** | Impact shake | 物体落下时带动整个画面震动 | 标题落地时添加冲击震动，在 0.4 s 内停稳。 |
 
-点击编号可打开动态示例。单个术语的时间、缓动数值与参考代码位于： `api/v1/en/e/<id>.txt` ([#001](../../api/v1/en/e/001.txt)).
+点击编号可打开动态示例。单个术语的时间、缓动数值与参考代码位于： `api/v1/zh-Hans/e/<id>.txt` ([#001](../../api/v1/zh-Hans/e/001.txt)).
 
 [全部分类](../README.md)
